@@ -5,12 +5,12 @@ services:
     image: mysql:8.0
     container_name: cs_inspect_mysql
     environment:
-      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
-      MYSQL_DATABASE: ${DB_NAME}
-      MYSQL_USER: ${DB_USER}
-      MYSQL_PASSWORD: ${DB_PASSWORD}
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: cs_inspect
+      MYSQL_USER: cs_inspect
+      MYSQL_PASSWORD: cs_inspect
     ports:
-      - "${DB_PORT}:3306"
+      - "3306:3306"
     volumes:
       - mysql_data:/var/lib/mysql
     networks:
